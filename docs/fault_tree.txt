@@ -1,0 +1,84 @@
+MADRASATI PLATFORM - FAULT TREE ANALYSIS
+=========================================
+
+                    ┌─────────────────────────────┐
+                    │    PLATFORM UNAVAILABLE    │
+                    │      DURING EXAM           │
+                    │      (TOP EVENT)           │
+                    └─────────────────────────────┘
+                                  │
+                                 OR
+                    ┌─────────────┼─────────────┐
+                    │             │             │
+                    ▼             ▼             ▼
+        ┌─────────────────┐ ┌─────────────┐ ┌─────────────────┐
+        │   NETWORK       │ │APPLICATION  │ │   DATABASE      │
+        │   FAILURES      │ │  CRASHES    │ │   FAILURES      │
+        └─────────────────┘ └─────────────┘ └─────────────────┘
+                │                 │                 │
+               OR                OR                OR
+        ┌───────┼───────┐ ┌───────┼───────┐ ┌───────┼───────┐
+        ▼       ▼       ▼ ▼       ▼       ▼ ▼       ▼       ▼
+    ┌────────┐ ┌────┐ ┌───┐ ┌────┐ ┌────┐ ┌───┐ ┌────┐ ┌────┐ ┌───┐
+    │Internet│ │CDN │ │DNS│ │Mem │ │Exc │ │Res│ │Pri │ │Con │ │Qry│
+    │Connect │ │Fail│ │Iss│ │Leak│ │Hdl │ │Exh│ │DB  │ │Pool│ │Tim│
+    └────────┘ └────┘ └───┘ └────┘ └────┘ └───┘ └────┘ └────┘ └───┘
+
+                    ┌─────────────────┐
+                    │  HUMAN ERRORS   │
+                    └─────────────────┘
+                            │
+                           OR
+                ┌───────────┼───────────┐
+                ▼           ▼           ▼
+        ┌─────────────┐ ┌─────────┐ ┌─────────────┐
+        │    BAD      │ │ CONFIG  │ │    POOR     │
+        │DEPLOYMENTS  │ │MISTAKES │ │ MONITORING  │
+        └─────────────┘ └─────────┘ └─────────────┘
+
+BASIC EVENTS DETAILS:
+=====================
+
+NETWORK FAILURES:
+• Internet Connectivity Issues
+• CDN Service Failures  
+• DNS Resolution Problems
+• Load Balancer Failures
+
+APPLICATION CRASHES:
+• Memory Leaks
+• Unhandled Exceptions
+• Resource Exhaustion
+• Dependency Service Failures
+
+DATABASE FAILURES:
+• Primary Database Crash
+• Connection Pool Exhaustion
+• Query Timeouts
+• Data Corruption
+
+HUMAN ERRORS:
+• Incorrect Deployments
+• Configuration Mistakes
+• Inadequate Monitoring Setup
+• Poor Incident Response
+
+MITIGATION STRATEGIES:
+======================
+✓ Multi-region deployment
+✓ Circuit breakers & retry logic
+✓ Database replication & failover
+✓ Automated monitoring & alerting
+✓ Incident response procedures
+✓ Regular disaster recovery drills
+✓ Change management processes
+✓ Infrastructure as Code
+
+PROBABILITY ESTIMATES:
+======================
+Network Failures:     0.02 (Medium)
+Application Crashes:  0.01 (Low-Medium)
+Database Failures:    0.005 (Low)
+Human Errors:         0.03 (Medium-High)
+
+Overall System POFOD: <0.001 (Target)
