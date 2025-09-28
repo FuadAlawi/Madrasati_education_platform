@@ -382,19 +382,5 @@ javadoc -d docs/api src/*.java
 3. Include performance benchmarks
 4. Document expected outcomes
 
-## 📄 License
 
-This project is developed for educational purposes as part of the Madrasati Education Platform reliability strategy.
-
-## 📞 Support
-
-For questions or issues:
-- **Technical Issues**: Create an issue in the repository
-- **Performance Questions**: Refer to the load testing documentation
-- **Architecture Discussions**: See the reliability strategy report
-
----
-
-**Last Updated**: September 2025  
-**Version**: 1.0  
-**Maintainer**: Reliability Engineering Team
+ 
